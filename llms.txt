@@ -1,0 +1,54 @@
+# Lumio (루미오 / ルミオ)
+
+> Lumio (루미오 / ルミオ) is a quiet, ad-free AI flashcard and FSRS spaced-repetition study app for iPhone (iOS) and Apple Watch, developed by iahtti (아이아띠). It turns a single photo, PDF page, or text note into review flashcards and resurfaces cards right before you forget—using pay-as-you-go credits instead of recurring subscriptions.
+
+## Core Capabilities
+
+- **AI Flashcard Generation**: Create study flashcards from a desk note photo, a PDF page, or pasted text (~3,000 characters per unit).
+- **FSRS Spaced Repetition**: Schedules reviews naturally around your memory curve using FSRS (Free Spaced Repetition Scheduler) with Again / Hard / Good / Easy ratings.
+- **Apple Watch & Widgets**: Review flashcards on your wrist during commutes, view daily card reminders on iPhone Home & Lock Screen widgets, and receive gentle, non-intrusive study notifications.
+- **Shared Deck & Template Library**: Import community study templates into your own deck or share your decks with other learners.
+- **Free Manual Study & Import**: FSRS reviews, manual flashcard writing, and CSV/TSV deck imports are free.
+- **Privacy-First & Ad-Free**: Zero advertisements and no third-party ad tracking; Sign in with Apple supported.
+
+## Pricing & Credit Model (No Subscription)
+
+Lumio uses consumable credits via Apple In-App Purchase (StoreKit 2) rather than monthly or annual subscriptions:
+
+- **Always Free**: FSRS spaced-repetition review, manual card creation, and CSV/TSV import.
+- **New Account & First Top-Up Bonuses**: 10 free credits upon first Apple Sign-In; 10% bonus credits on first purchase.
+- **Credit Packages (USD)**:
+  - **Starter (체험 / 体験)**: $0.99 — 55 credits
+  - **Basic (입문 / 入門)**: $1.99 — 260 credits
+  - **Standard (표준 / 標準)**: $4.99 — 650 credits
+  - **Pro (집중 / 集中)**: $9.99 — 2,000 credits
+- **Credit Usage & Validity**:
+  - AI flashcard generation: 3 credits per input unit during launch discount (regular 4 credits; 1 photo, 1 PDF page, or ~3,000 characters of text).
+  - Shared template import: 1 credit per 10 cards (rounded up).
+  - Credits remain valid for 1 year on a rolling basis from the most recent top-up date.
+
+## Supported Platforms & Languages
+
+- **Available Now**: iPhone (iOS), Apple Watch (watchOS)
+- **In Preparation**: Android, Android Watch (Wear OS)
+- **Interface & Landing Page Languages**: Korean (`ko`), English (`en`), Japanese (`ja`)
+
+## Publisher & Contact
+
+- **Publisher**: iahtti (아이아띠 / アイアッティ)
+- **Representative (CEO)**: Junyoung Lee (이준영 / イ・ジュンヨン)
+- **Business Registration No. (Korea)**: 261-76-00594
+- **Contact & Support**: mailto:younghwen@naver.com
+
+## Official Pages
+
+- [Lumio Home (한국어)](https://www.lumioapp.win/): Korean main landing page for 루미오.
+- [Lumio Home (English)](https://www.lumioapp.win/index-en.html): English main landing page for Lumio.
+- [Lumio Home (日本語)](https://www.lumioapp.win/index-ja.html): Japanese main landing page for Lumio（ルミオ）.
+- [이용약관 (Terms of Service — KO)](https://www.lumioapp.win/terms.html): Korean terms governing the Lumio iOS app, credits, and services.
+- [Terms of Service (EN)](https://www.lumioapp.win/terms-en.html): English terms of service for Lumio.
+- [利用規約 (Terms of Service — JA)](https://www.lumioapp.win/terms-ja.html): Japanese terms of service for Lumio.
+- [개인정보처리방침 (Privacy Policy — KO)](https://www.lumioapp.win/privacy.html): Korean privacy policy for the Lumio iOS app and server services.
+- [Privacy Policy (EN)](https://www.lumioapp.win/privacy-en.html): English privacy policy for Lumio.
+- [プライバシーポリシー (Privacy Policy — JA)](https://www.lumioapp.win/privacy-ja.html): Japanese privacy policy for Lumio.
+- [XML Sitemap](https://www.lumioapp.win/sitemap.xml): Multilingual XML sitemap with `hreflang` annotations.

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Home pages (ko / en / ja) -->
+  <url>
+    <loc>https://www.lumioapp.win/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/index-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/index-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/index-en.html" />
+  </url>
+  <url>
+    <loc>https://www.lumioapp.win/index-en.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/index-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/index-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/index-en.html" />
+  </url>
+  <url>
+    <loc>https://www.lumioapp.win/index-ja.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/index-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/index-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/index-en.html" />
+  </url>
+
+  <!-- Terms of Service pages (ko / en / ja) -->
+  <url>
+    <loc>https://www.lumioapp.win/terms.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/terms.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/terms-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/terms-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/terms-en.html" />
+  </url>
+  <url>
+    <loc>https://www.lumioapp.win/terms-en.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/terms.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/terms-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/terms-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/terms-en.html" />
+  </url>
+  <url>
+    <loc>https://www.lumioapp.win/terms-ja.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/terms.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/terms-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/terms-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/terms-en.html" />
+  </url>
+
+  <!-- Privacy Policy pages (ko / en / ja) -->
+  <url>
+    <loc>https://www.lumioapp.win/privacy.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/privacy-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/privacy-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/privacy-en.html" />
+  </url>
+  <url>
+    <loc>https://www.lumioapp.win/privacy-en.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/privacy-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/privacy-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/privacy-en.html" />
+  </url>
+  <url>
+    <loc>https://www.lumioapp.win/privacy-ja.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.lumioapp.win/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.lumioapp.win/privacy-en.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.lumioapp.win/privacy-ja.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.lumioapp.win/privacy-en.html" />
+  </url>
+</urlset>
