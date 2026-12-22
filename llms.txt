@@ -29,7 +29,7 @@ Lumio uses consumable credits via Apple In-App Purchase (StoreKit 2) rather than
 
 ## Supported Platforms & Languages
 
-- **Available Now**: iPhone (iOS), Apple Watch (watchOS)
+- **Available Now**: iPhone (iOS) and Apple Watch (watchOS) — available on the Apple App Store (`id6787978660`)
 - **In Preparation**: Android, Android Watch (Wear OS)
 - **Interface & Landing Page Languages**: Korean (`ko`), English (`en`), Japanese (`ja`)
 
@@ -42,6 +42,9 @@ Lumio uses consumable credits via Apple In-App Purchase (StoreKit 2) rather than
 
 ## Official Pages
 
+- [Lumio on the App Store (KR)](https://apps.apple.com/kr/app/lumio/id6787978660): Official Korean Apple App Store download page for iPhone and Apple Watch.
+- [Lumio on the App Store (US / Global)](https://apps.apple.com/us/app/lumio/id6787978660): Official English Apple App Store download page for iPhone and Apple Watch.
+- [Lumio on the App Store (JP)](https://apps.apple.com/jp/app/lumio/id6787978660): Official Japanese Apple App Store download page for iPhone and Apple Watch.
 - [Lumio Home (한국어)](https://www.lumioapp.win/): Korean main landing page for 루미오.
 - [Lumio Home (English)](https://www.lumioapp.win/index-en.html): English main landing page for Lumio.
 - [Lumio Home (日本語)](https://www.lumioapp.win/index-ja.html): Japanese main landing page for Lumio（ルミオ）.

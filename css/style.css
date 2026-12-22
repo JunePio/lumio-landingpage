@@ -314,6 +314,24 @@ img {
   font-weight: 600;
   color: var(--text-muted);
   margin-bottom: 24px;
+  transition: border-color 0.25s var(--ease), color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+
+a.hero-badge:hover {
+  border-color: var(--border-strong);
+  color: var(--accent-light);
+  transform: translateY(-1px);
+}
+
+.hero-badge-arrow {
+  font-size: 0.78rem;
+  opacity: 0.75;
+  transition: transform 0.25s var(--ease), opacity 0.25s var(--ease);
+}
+
+a.hero-badge:hover .hero-badge-arrow {
+  opacity: 1;
+  transform: translate(1px, -1px);
 }
 
 .badge-dot {
@@ -380,6 +398,14 @@ img {
   border: none;
   cursor: pointer;
   transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  fill: currentColor;
+  transform: translateY(-1px);
 }
 
 .btn-primary {
